@@ -28,7 +28,6 @@ train_model.py                       # trains + evaluates model_full and model_n
 predict.py                           # scores validation.csv and december_chart_inputs.csv
 score.py                             # provided scorer (validates outputs, builds the chart)
 validation_predictions.csv           # final output: load_id, predicted_rate
-Freight_Rate_Modeling_Report.docx    # written report
 scorer_results/candidate_december.png
 requirements.txt
 ```
